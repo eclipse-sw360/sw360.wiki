@@ -13,14 +13,17 @@
 - Status of CVE endpoints
 - Commiters 101: Merge on master process ( reviewers x timing ) ?
 - Reduce the amount of ways to deploy sw360 ?
-- [PR 1473 Project Vulnerability by external ID](https://github.com/eclipse/sw360/pull/1473)
-- [PR 1476 Docker Fossology decouple](https://github.com/eclipse/sw360/pull/1476)
 
 ## Meeting Minutes
 
 ### 2022.03.09
 Chair: [@Anupam](https://github.com/ag4ums)
 Meeting Notes: [@Helio](https://github.com/heliocastro)
+
+- [PR 1473 Project Vulnerability by external ID](https://github.com/eclipse/sw360/pull/1473)
+  - Assigned to: [@Anupam](https://github.com/ag4ums)
+- [PR 1476 Docker Fossology decouple](https://github.com/eclipse/sw360/pull/1476)
+  - Assigned to [@mcjaeger)(https://github.com/mcjaeger)
 
 ### 2022.03.02
 
