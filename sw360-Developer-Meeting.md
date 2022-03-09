@@ -7,7 +7,7 @@
 * **Where**: [sw360 Jitsi](https://meet.jit.si/sw360-community)
   * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
 
-## Next Agenda ( 2022.03.09 )
+## Next Agenda ( 2022.03.16 )
 - Reduce the amount of ways to deploy sw360 ?
 
 ## Meeting Minutes
@@ -16,11 +16,12 @@
 Chair: [@Anupam](https://github.com/ag4ums)
 Meeting Notes: [@Helio](https://github.com/heliocastro)
 
+- CVE endpoints
 - [PR 1473 Project Vulnerability by external ID](https://github.com/eclipse/sw360/pull/1473)
   - Assigned to: [@Anupam](https://github.com/ag4ums)
 - [PR 1476 Docker Fossology decouple](https://github.com/eclipse/sw360/pull/1476)
   - Assigned to [@mcjaeger](https://github.com/mcjaeger)
-- Status of CVE endpoints
+- Status of Github Dependabot
   - Reported WIP by [@abdul](https://github.com/akapti)
     - Issue assigned: https://github.com/eclipse/sw360/issues/1481
 - [Bug 1478 Fossology Upload Scan](https://github.com/eclipse/sw360/issues/1478)
