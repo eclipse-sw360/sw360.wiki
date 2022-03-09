@@ -16,14 +16,14 @@
 Chair: [@Anupam](https://github.com/ag4ums)
 Meeting Notes: [@Helio](https://github.com/heliocastro)
 * [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-09)
-* [Merged pull requests (W09)](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-09)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-09)
 
 ### 2022.03.09
 Chair: [@Anupam](https://github.com/ag4ums)
 Meeting Notes: [@Helio](https://github.com/heliocastro)
 
 * [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-02)
-* [Merged pull requests (W09)](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-02)
+* [Merged pull requests)](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-02)
 - CVE endpoints
   - [@helio](https://github.com/heliocastro) will inquiry on OpenChain members  
 - [PR 1473 Project Vulnerability by external ID](https://github.com/eclipse/sw360/pull/1473)
@@ -45,7 +45,7 @@ Meeting Notes: [@Helio](https://github.com/heliocastro)
 Chair: [@Anupam](https://github.com/ag4ums)
 Meeting Notes: [@Helio](https://github.com/heliocastro)
 
-* [Merged pull requests (W08)](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-02-23)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-02-23)
 * [Pull request 1274](https://github.com/eclipse/sw360/pull/1274) - Decided to left it open [@Anupam](https://github.com/ag4ums)
 * **Angular UI** - Code is old and not simply portable to modern NodeJS. Second attempt will be done with old release to evaluate properly if it is still valid to use it. [@Helio](https://github.com/heliocastro)
 * **SPDX report** Toshiba has advanced on their [fork branch](https://github.com/toshiba/sw360/tree/dev/feature-spdx_information_management). Not yet ready for pull request. [@Kouki Hama](https://github.com/KoukiHama)   
