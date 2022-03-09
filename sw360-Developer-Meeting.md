@@ -9,7 +9,6 @@
 
 ## Next Agenda ( 2022.03.09 )
 - [Bug 1478 Fossology Upload Scan](https://github.com/eclipse/sw360/issues/1478)
-- Vulnerabilities reported by [Github Dependabot](https://github.com/eclipse/sw360/security/dependabot)
 - Commiters 101: Merge on master process ( reviewers x timing ) ?
 - Reduce the amount of ways to deploy sw360 ?
 
