@@ -23,7 +23,7 @@ Meeting Notes: [@Helio](https://github.com/heliocastro)
 - [PR 1473 Project Vulnerability by external ID](https://github.com/eclipse/sw360/pull/1473)
   - Assigned to: [@Anupam](https://github.com/ag4ums)
 - [PR 1476 Docker Fossology decouple](https://github.com/eclipse/sw360/pull/1476)
-  - Assigned to [@mcjaeger)(https://github.com/mcjaeger)
+  - Assigned to [@mcjaeger](https://github.com/mcjaeger)
 
 ### 2022.03.02
 
