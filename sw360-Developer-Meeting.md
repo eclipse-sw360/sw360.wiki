@@ -8,7 +8,6 @@
   * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
 
 ## Next Agenda ( 2022.03.09 )
-- [Bug 1478 Fossology Upload Scan](https://github.com/eclipse/sw360/issues/1478)
 - Commiters 101: Merge on master process ( reviewers x timing ) ?
 - Reduce the amount of ways to deploy sw360 ?
 
@@ -25,7 +24,8 @@ Meeting Notes: [@Helio](https://github.com/heliocastro)
 - Status of CVE endpoints
   - Reported WIP by [@abdul](https://github.com/akapti)
     - Issue assigned: https://github.com/eclipse/sw360/issues/1481
-
+- [Bug 1478 Fossology Upload Scan](https://github.com/eclipse/sw360/issues/1478)
+  - Recognized as Fossology bug. A fossology bug should be open and assign the respective url 
 
 ### 2022.03.02
 
