@@ -23,7 +23,7 @@ Meeting Notes: [@Helio](https://github.com/heliocastro)
 - [PR 1476 Docker Fossology decouple](https://github.com/eclipse/sw360/pull/1476)
   - Assigned to [@mcjaeger](https://github.com/mcjaeger)
 - Status of CVE endpoints
-  - Reported WIP by [@abdul]((https://github.com/akapti)
+  - Reported WIP by [@abdul](https://github.com/akapti)
     - Issue assigned: https://github.com/eclipse/sw360/issues/1481
 
 
