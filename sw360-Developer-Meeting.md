@@ -17,7 +17,7 @@
 ## Meeting Minutes
 
 ### 2022.03.09
-Chair: 
+Chair: [@Anupam](https://github.com/ag4ums)
 Meeting Notes: [@Helio](https://github.com/heliocastro)
 
 ### 2022.03.02
