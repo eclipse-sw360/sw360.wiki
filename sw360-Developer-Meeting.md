@@ -8,15 +8,24 @@
   * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
 
 ## Next Agenda ( 2022.03.16 )
-- Reduce the amount of ways to deploy sw360 ?
+- Reduce the amount of ways to deploy sw360 ? ( Review )
+- [@helio](https://github.com/heliocastro) - Request from openchain members what they are using
 
 ## Meeting Minutes
+### 2022.03.09
+Chair: [@Anupam](https://github.com/ag4ums)
+Meeting Notes: [@Helio](https://github.com/heliocastro)
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-09)
+* [Merged pull requests (W09)](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-09)
 
 ### 2022.03.09
 Chair: [@Anupam](https://github.com/ag4ums)
 Meeting Notes: [@Helio](https://github.com/heliocastro)
 
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-02)
+* [Merged pull requests (W09)](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-02)
 - CVE endpoints
+  - [@helio](https://github.com/heliocastro) will inquiry on OpenChain members  
 - [PR 1473 Project Vulnerability by external ID](https://github.com/eclipse/sw360/pull/1473)
   - Assigned to: [@Anupam](https://github.com/ag4ums)
 - [PR 1476 Docker Fossology decouple](https://github.com/eclipse/sw360/pull/1476)
