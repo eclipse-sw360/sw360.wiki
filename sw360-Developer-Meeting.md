@@ -10,7 +10,6 @@
 ## Next Agenda ( 2022.03.09 )
 - [Bug 1478 Fossology Upload Scan](https://github.com/eclipse/sw360/issues/1478)
 - Vulnerabilities reported by [Github Dependabot](https://github.com/eclipse/sw360/security/dependabot)
-- Status of CVE endpoints
 - Commiters 101: Merge on master process ( reviewers x timing ) ?
 - Reduce the amount of ways to deploy sw360 ?
 
@@ -24,6 +23,9 @@ Meeting Notes: [@Helio](https://github.com/heliocastro)
   - Assigned to: [@Anupam](https://github.com/ag4ums)
 - [PR 1476 Docker Fossology decouple](https://github.com/eclipse/sw360/pull/1476)
   - Assigned to [@mcjaeger](https://github.com/mcjaeger)
+- Status of CVE endpoints
+  - Reported WIP by [@abdul]
+
 
 ### 2022.03.02
 
