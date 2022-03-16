@@ -12,6 +12,12 @@
 - [@helio](https://github.com/heliocastro) - Request from openchain members what they are using
 
 ## Meeting Minutes
+### 2022.03.16
+Chair:[@Helio](https://github.com/heliocastro)
+Notes:[@Michael](https://github.com/mcjaeger)
+
+* new issue: presented openidconnect: unable to fetch user issue. no solution so far, need further investigation
+
 ### 2022.03.09
 Chair: [@Anupam](https://github.com/ag4ums)
 Meeting Notes: [@Helio](https://github.com/heliocastro)
