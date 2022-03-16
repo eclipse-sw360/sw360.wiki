@@ -28,6 +28,11 @@ Notes:[@Michael](https://github.com/mcjaeger)
   * based on tailwind for layout and appearance
   * (Helio shows explains code structure of the implementation) 
   * initial goal: assess if that is a viable to way to go ahead
+
+* There isa meeting proposed for talking about *How do people use sw360?*
+  * more info: https://sw360chat.slack.com/archives/C68C2RYS3/p1647268142179459
+  * will be on April 1st 2022
+  * details presented soon.
  
 ### 2022.03.09
 Chair: [@Anupam](https://github.com/ag4ums)
