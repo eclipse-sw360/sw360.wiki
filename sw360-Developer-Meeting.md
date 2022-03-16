@@ -12,12 +12,8 @@
 - [@helio](https://github.com/heliocastro) - Request from openchain members what they are using
 
 ## Meeting Minutes
+
 ### 2022.03.16
-Chair:[@Helio](https://github.com/heliocastro)
-Notes:[@Michael](https://github.com/mcjaeger)
-
-
-### 2022.03.09
 Chair:[@Helio](https://github.com/heliocastro)
 Notes:[@Michael](https://github.com/mcjaeger)
 
