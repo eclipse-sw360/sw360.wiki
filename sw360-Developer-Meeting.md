@@ -16,13 +16,20 @@
 Chair:[@Helio](https://github.com/heliocastro)
 Notes:[@Michael](https://github.com/mcjaeger)
 
-* new issue: presented openidconnect: unable to fetch user issue. no solution so far, need further investigation
 
 ### 2022.03.09
-Chair: [@Anupam](https://github.com/ag4ums)
-Meeting Notes: [@Helio](https://github.com/heliocastro)
+Chair:[@Helio](https://github.com/heliocastro)
+Notes:[@Michael](https://github.com/mcjaeger)
+
 * [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-09)
+  * new issue: presented openidconnect: unable to fetch user issue. no solution so far, need further investigation
 * [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-09)
+
+* News: new interface (action: replace liferay)
+  * Helio talks about the new interface working, will be shown soon
+  * almost all tabs covered
+  * initial goal: assess if that is a viable to way to go ahead
+ 
 
 ### 2022.03.09
 Chair: [@Anupam](https://github.com/ag4ums)
