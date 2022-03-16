@@ -24,7 +24,8 @@ Notes:[@Michael](https://github.com/mcjaeger)
 * News: new interface (action: replace liferay)
   * Helio talks about the new interface working, will be shown soon
   * almost all tabs covered
-  * based on https://svelte.dev/
+  * based on https://svelte.dev/ for building elements
+  * based on tailwind for layout and appearance
   * (Helio shows explains code structure of the implementation) 
   * initial goal: assess if that is a viable to way to go ahead
  
