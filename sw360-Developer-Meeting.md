@@ -24,9 +24,10 @@ Notes:[@Michael](https://github.com/mcjaeger)
 * News: new interface (action: replace liferay)
   * Helio talks about the new interface working, will be shown soon
   * almost all tabs covered
+  * based on https://svelte.dev/
+  * (Helio shows explains code structure of the implementation) 
   * initial goal: assess if that is a viable to way to go ahead
  
-
 ### 2022.03.09
 Chair: [@Anupam](https://github.com/ag4ums)
 Meeting Notes: [@Helio](https://github.com/heliocastro)
