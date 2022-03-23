@@ -7,19 +7,30 @@
 * **Where**: [sw360 Jitsi](https://meet.jit.si/sw360-community)
   * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
 
-## Next Agenda ( 2022.03.16 )
+## Next Agenda ( 2022.03.30 )
 - Reduce the amount of ways to deploy sw360 ? ( Review )
 - [@helio](https://github.com/heliocastro) - Request from openchain members what they are using
 
 ## Meeting Minutes
+### 2022.03.23
+Chair: Not Yet
+Notes:[@helio](https://github.com/heliocastro)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-23)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-23)
+
+* Agenda Topics:
+  * POC for new interface ( demo [@helio](https://github.com/heliocastro) )
+  * Self merge mistake and how to mitigate
+  * New projects interface. Do you know that we have a [Pull Request Board](https://github.com/eclipse/sw360/projects/5) and an [Issues Board](https://github.com/eclipse/sw360/projects/4)
 
 ### 2022.03.16
 Chair:[@Helio](https://github.com/heliocastro)
 Notes:[@Michael](https://github.com/mcjaeger)
 
-* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-09)
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-16)
   * new issue: presented openidconnect: unable to fetch user issue. no solution so far, need further investigation
-* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-09)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-16)
 
 * News: new interface (action: replace liferay)
   * Helio talks about the new interface working, will be shown soon
