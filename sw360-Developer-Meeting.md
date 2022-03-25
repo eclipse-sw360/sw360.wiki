@@ -10,10 +10,11 @@
 ## Next Agenda ( 2022.03.30 )
 - Reduce the amount of ways to deploy sw360 ? ( Review )
 - [@helio](https://github.com/heliocastro) - Request from openchain members what they are using
+- Simple way to mark spontaneous meetings. Jitsi platform is stable, and good center of contact. We need now a formal way to set on demand meetings.
 
 ## Meeting Minutes
 ### 2022.03.23
-Chair: Not Yet
+Chair: [@Anupam](https://github.com/ag4ums)
 Notes:[@helio](https://github.com/heliocastro)
 
 * [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-23)
@@ -22,7 +23,14 @@ Notes:[@helio](https://github.com/heliocastro)
 * Agenda Topics:
   * POC for new interface ( demo [@helio](https://github.com/heliocastro) )
   * Self merge mistake and how to mitigate
-  * New projects interface. Do you know that we have a [Pull Request Board](https://github.com/eclipse/sw360/projects/5) and an [Issues Board](https://github.com/eclipse/sw360/projects/4)
+    * We keep the self care process. No need to request strict measures for Eclipse maintainers.
+  * New projects interface. Do you know that we have a [Pull Request Board](https://github.com/eclipse/sw360/projects/5) and an [Issues Board](https://github.com/eclipse/sw360/projects/4). The previous Triage Bug meeting failed due not formal meeting date. Can we use Github ?
+    * Partially agreed. Need to put efforts on it.
+
+* Open Discussion
+  * Pull request: [#1477 - Generate and save excel to file system, Download generated file with token](https://github.com/eclipse/sw360/pull/1477) - [@Anupam](https://github.com/ag4ums) mentioned possible workaround. No easy solution foresee yet
+  * Pull request: [#1476 - modify translation for search function](https://github.com/eclipse/sw360/pull/1486) - (https://github.com/KoukiHama) remember the open PR. Minor changes should be easy to do verification
+  * Bug Triage meeting marked for 2022.04.25
 
 ### 2022.03.16
 Chair:[@Helio](https://github.com/heliocastro)
