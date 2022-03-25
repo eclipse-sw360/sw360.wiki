@@ -10,7 +10,7 @@
 
 ***
 
-[Pull Request Board](https://github.com/eclipse/sw360/projects/5) | [Issues Board](https://github.com/eclipse/sw360/projects/4)
+[Pull Request Board](https://github.com/eclipse/sw360/projects/4) | [Issues Board](https://github.com/eclipse/sw360/projects/5)
 
 ***
 
