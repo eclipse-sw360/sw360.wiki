@@ -7,10 +7,19 @@
 * **Where**: [sw360 Jitsi](https://meet.jit.si/sw360-community)
   * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
 
+
+***
+
+[Pull Request Board](https://github.com/eclipse/sw360/projects/5) | [Issues Board](https://github.com/eclipse/sw360/projects/4)
+
+***
+
 ## Next Agenda ( 2022.03.30 )
 - Reduce the amount of ways to deploy sw360 ? ( Review )
 - [@helio](https://github.com/heliocastro) - Request from openchain members what they are using
 - Simple way to mark spontaneous meetings. Jitsi platform is stable, and good center of contact. We need now a formal way to set on demand meetings.
+
+***
 
 ## Meeting Minutes
 ### 2022.03.23
@@ -32,6 +41,8 @@ Notes:[@helio](https://github.com/heliocastro)
   * Pull request: [#1476 - modify translation for search function](https://github.com/eclipse/sw360/pull/1486) - (https://github.com/KoukiHama) remember the open PR. Minor changes should be easy to do verification
   * Bug Triage meeting marked for 2022.04.25
 
+***
+
 ### 2022.03.16
 Chair:[@Helio](https://github.com/heliocastro)
 Notes:[@Michael](https://github.com/mcjaeger)
@@ -52,6 +63,8 @@ Notes:[@Michael](https://github.com/mcjaeger)
   * more info: https://sw360chat.slack.com/archives/C68C2RYS3/p1647268142179459
   * will be on April 1st 2022
   * details presented soon.
+
+***
  
 ### 2022.03.09
 Chair: [@Anupam](https://github.com/ag4ums)
@@ -74,6 +87,7 @@ Meeting Notes: [@Helio](https://github.com/heliocastro)
   - Pull request is always need to be reviewed
   - [@mcjaeger](https://github.com/mcjaeger) Suggested to do a often cleanup of pull requests, setting date by this group
 
+***
 
 ### 2022.03.02
 
