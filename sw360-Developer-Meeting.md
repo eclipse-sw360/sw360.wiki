@@ -28,6 +28,7 @@ Notes:[@helio](https://github.com/heliocastro)
 * [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-30)
 
 * Agenda Topics:
+  * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
   * Reduce the amount of ways to deploy sw360 ? ( Review )
   * [@helio](https://github.com/heliocastro) - Request from openchain members what they are using
   * Simple way to mark spontaneous meetings. Jitsi platform is stable, and good center of contact. We need now a formal way to set on demand meetings.
