@@ -1,6 +1,6 @@
 * **When**: Every Wednesday
 * **Time**: 
-  * 10:00 CET ( Central European Time ) - 11:00 CEST ( Central European Summer time )
+  * 10:00 CET ( Central European Time )
   * 14:30 IST ( India Standard Time )
   * 18:00 JST ( Japan Standard Time )
   * 01:00 AM PST ( Pacific Standard Time )
