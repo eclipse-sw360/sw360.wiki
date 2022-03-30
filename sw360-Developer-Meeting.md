@@ -1,6 +1,6 @@
 * **When**: Every Wednesday
 * **Time**: 
-  * 10:00 CET ( Central European Time )
+  * 10:00 CET ( Central European Time ) - 11:00 CEST ( Central European Summer time )
   * 14:30 IST ( India Standard Time )
   * 18:00 JST ( Japan Standard Time )
   * 01:00 AM PST ( Pacific Standard Time )
@@ -14,12 +14,24 @@
 
 ***
 
-## Next Agenda ( 2022.03.30 )
-- Reduce the amount of ways to deploy sw360 ? ( Review )
-- [@helio](https://github.com/heliocastro) - Request from openchain members what they are using
-- Simple way to mark spontaneous meetings. Jitsi platform is stable, and good center of contact. We need now a formal way to set on demand meetings.
+## Next Agenda ( 2022.04.6 )
 
 ***
+
+## Meeting Minutes
+### 2022.03.30
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes:[@helio](https://github.com/heliocastro)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-30)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-30)
+
+* Agenda Topics:
+  * Reduce the amount of ways to deploy sw360 ? ( Review )
+  * [@helio](https://github.com/heliocastro) - Request from openchain members what they are using
+  * Simple way to mark spontaneous meetings. Jitsi platform is stable, and good center of contact. We need now a formal way to set on demand meetings.
+  * Change of meeting time due CEST ( Central European Summer Time )
+
 
 ## Meeting Minutes
 ### 2022.03.23
