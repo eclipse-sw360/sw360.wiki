@@ -25,8 +25,8 @@
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes:[@helio](https://github.com/heliocastro)
 
-* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-04-06)
-* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-04-06)
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-30)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-30)
 
 * Agenda Topics
 
@@ -37,8 +37,8 @@ Notes:[@helio](https://github.com/heliocastro)
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes:[@helio](https://github.com/heliocastro)
 
-* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-30)
-* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-30)
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-23)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-23)
 
 * Agenda Topics:
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
@@ -53,8 +53,8 @@ Notes:[@helio](https://github.com/heliocastro)
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes:[@helio](https://github.com/heliocastro)
 
-* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-23)
-* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-23)
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-16)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-16)
 
 * Agenda Topics:
   * POC for new interface ( demo [@helio](https://github.com/heliocastro) )
@@ -74,9 +74,9 @@ Notes:[@helio](https://github.com/heliocastro)
 Chair:[@Helio](https://github.com/heliocastro)
 Notes:[@Michael](https://github.com/mcjaeger)
 
-* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-16)
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-9)
   * new issue: presented openidconnect: unable to fetch user issue. no solution so far, need further investigation
-* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-16)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-9)
 
 * News: new interface (action: replace liferay)
   * Helio talks about the new interface working, will be shown soon
