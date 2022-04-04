@@ -16,7 +16,11 @@
 ***
 
 ## Open Agenda ( to be include in next meeting or subsequent )
-
+ * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+ * Component Release relationships and  project types are hardcoded in java code.  [Comment in Slack](https://sw360chat.slack.com/archives/C68C2RYS3/p1648660442351959?thread_ts=1648552158.106709&cid=C68C2RYS3)  ( [@alpianon
+](https://github.com/alpianon) )
+ * Demo about new function for Department Management https://github.com/eclipse/sw360/issues/1439 ([@tienlee](https://github.com/tienlee) & [@koukihama](https://github.com/KoukiHama)  )
+ * How to explain better the Eclipse process to people has a easy step in (All attendees in telco )
 
 ***
 
