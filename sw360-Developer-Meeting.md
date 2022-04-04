@@ -1,12 +1,13 @@
 * **When**: Every Wednesday
 * **Time**: 
-  * 10:00 CET ( Central European Time ) Summer time switch last weekend of March (Fixme!)
+  * 10:00 CEST ( Central European Time )
   * 14:30 IST ( India Standard Time )
   * 18:00 JST ( Japan Standard Time )
   * 01:00 AM PST ( Pacific Standard Time )
 * **Where**: [sw360 Jitsi](https://meet.jit.si/sw360-community)
   * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
 
+- First regular 10 minutes will be reserved for discuss specific open bugs/features requests as upon mention ahead on the regular agenda
 
 ***
 
@@ -14,8 +15,20 @@
 
 ***
 
-## Next Agenda ( 2022.04.6 )
-- Open Topics
+## Open Agenda ( to be include in next meeting or subsequent )
+
+
+***
+
+## Meeting Minutes
+### 2022.03.06
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes:[@helio](https://github.com/heliocastro)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-03-06)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-03-06)
+
+* Agenda Topics
 
 ***
 
