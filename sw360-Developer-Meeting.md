@@ -38,6 +38,7 @@ Notes:[@helio](https://github.com/heliocastro)
     * Importance of purl now and possible inclusion
     * Database move from couchdb and migration test client
     * Liferay migration to new codebase
+    * Can we go to gradle ?
 
 ***
 
