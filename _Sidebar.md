@@ -2,8 +2,8 @@
 * [Community Meetings](./Community-Meetings)
 * [Dev Adding New Fields to Existing Classes](./Dev-Adding-New-Fields-to-Existing-Classes)
 * Dev Adding a new portlet
-* [Backend](./Dev-Adding-a-new-portlet%3A-Backend)
-* [Frontend](./Dev-Adding-a-new-portlet%3A-Frontend)
+  * [Backend](./Dev-Adding-a-new-portlet%3A-Backend)
+  * [Frontend](./Dev-Adding-a-new-portlet%3A-Frontend)
 * [Dev Arch General](./Dev-Arch-General)
 * [Dev Arch Topics](./Dev-Arch-Topics)
 * [Dev Branches](./Dev-Branches)
