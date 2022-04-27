@@ -28,6 +28,16 @@ Notes:[@helio](https://github.com/heliocastro)
 
 * Agenda Topics
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+    * [chores(upgrade): Upgrade Liferay to 7.4.3.18 GA18](https://github.com/eclipse/sw360/pull/1508)
+    * [(chores): fix security vulnerabilities](https://github.com/eclipse/sw360/pull/1482)
+    * [feat(exportExcel): Generate and save excel to file system, Download generated file with token](https://github.com/eclipse/sw360/pull/1477)
+    * [Manage release/component by purl(package-url)](https://github.com/eclipse/sw360/issues/1033)
+
+  * Multiple subjects discussions
+    * Merge Siemens ( and other companies ) to sw360 main roadmap to become a single unique one
+    * Importance of purl now and possible inclusion
+    * Database move from couchdb and migration test client
+    * Liferay migration to new codebase
 
 ***
 
