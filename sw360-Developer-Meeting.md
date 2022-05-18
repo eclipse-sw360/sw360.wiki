@@ -17,6 +17,9 @@
 
 ## Open Agenda ( to be include in next meeting or subsequent )
 
+[@shi9qiu](https://github.com/shi9qiu) plan to introduce his new idea about management to components'
+dependency 
+
 ***
 
 ## Meeting Minutes
