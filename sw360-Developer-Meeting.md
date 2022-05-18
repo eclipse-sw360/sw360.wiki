@@ -44,6 +44,7 @@ Notes:[@helio](https://github.com/heliocastro)
 * Agenda Topics
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
 
+***
 
 ### 2022.05.04
 Chair: [@Anupam](https://github.com/ag4ums)
