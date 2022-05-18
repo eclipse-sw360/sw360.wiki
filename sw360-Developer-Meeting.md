@@ -32,6 +32,13 @@ Notes:[@helio](https://github.com/heliocastro)
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
   * Roadmap and Architecture meetings
 
+* Discussed topics
+  * Postponed roadmap alignment due general holidays starting on Europe
+  * Architecture meeting will be done 30 minutes before regular meeting. [@Anupam](https://github.com/ag4ums) will senfd invite
+
+  **HOT TOPIC**
+  **Two weeks notice from NOW to rename branch from master to main**
+
 ***
 
 ### 2022.05.11
