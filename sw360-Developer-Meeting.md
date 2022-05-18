@@ -20,6 +20,7 @@
 ***
 
 ## Meeting Minutes
+
 ### 2022.05.11
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes:[@helio](https://github.com/heliocastro)
@@ -31,8 +32,8 @@ Notes:[@helio](https://github.com/heliocastro)
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
   * Roadmap and Architecture meetings
 
+***
 
-## Meeting Minutes
 ### 2022.05.11
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes:[@helio](https://github.com/heliocastro)
@@ -44,7 +45,6 @@ Notes:[@helio](https://github.com/heliocastro)
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
 
 
-## Meeting Minutes
 ### 2022.05.04
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes:[@helio](https://github.com/heliocastro)
@@ -60,8 +60,6 @@ Notes:[@helio](https://github.com/heliocastro)
 
 ***
 
-
-## Meeting Minutes
 ### 2022.04.27
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes:[@helio](https://github.com/heliocastro)
