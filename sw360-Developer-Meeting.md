@@ -24,6 +24,19 @@
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes:[@helio](https://github.com/heliocastro)
 
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-05-11)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-05-11)
+
+* Agenda Topics
+  * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+  * Roadmap and Architecture meetings
+
+
+## Meeting Minutes
+### 2022.05.11
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes:[@helio](https://github.com/heliocastro)
+
 * [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-05-04)
 * [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-05-04)
 
