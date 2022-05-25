@@ -18,7 +18,7 @@ Agenda:
 * 9:55 - Closing
 
 ## Regular sw360 dev meeting
-https://github.com/eclipse/sw360/wiki/sw360-Developer-Meeting
+https://github.com/eclipse/sw360/wiki/Developer-Meetings
 
 ## Links on chat information:
 * [OpenChain Project Community and Work Groups](https://www.openchainproject.org/community)
