@@ -4,10 +4,14 @@
 
 **Topics in no particular order:**
 
+### Prio 0
 - Attachments as external entities
-- Database migration from CouchDB
-- API restructure
-- New Web based external interface
-- Self Auth
+
+### Prio 1
 - Mapping library usage
+- API restructure
+- Database migration from CouchDB
+### Prio 2
+- Self Auth
+- New Web based external interface
 
