@@ -1,4 +1,4 @@
-# Architecure Meetings
+# Architecture Meetings
 
 ## ARCH 101 - 2022.05.25 - Bootstrap
 
