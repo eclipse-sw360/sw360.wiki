@@ -4,6 +4,7 @@
 
 **Topics in no particular order:**
 
+- Attachments as external entities
 - Database migration from CouchDB
 - API restructure
 - New Web based external interface
