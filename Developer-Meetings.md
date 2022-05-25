@@ -17,7 +17,17 @@
 
 ## Open Agenda ( to be include in next meeting or subsequent )
 
-[@shi9qiu](https://github.com/shi9qiu) plan to introduce his new idea about management to components'
+### 2022.05.25
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@helio](https://github.com/heliocastro)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-05-18)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-05-18)
+
+* Agenda Topics
+  * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+  * [@shi9qiu](https://github.com/shi9qiu) plan to introduce his new idea about management to components
+  * [@helio](https://github.com/heliocastro) Place to move sw360 info from Wiki ?
 dependency 
 
 ***
@@ -26,7 +36,7 @@ dependency
 
 ### 2022.05.18
 Chair: [@Anupam](https://github.com/ag4ums)
-Notes:[@helio](https://github.com/heliocastro)
+Notes: [@helio](https://github.com/heliocastro)
 
 * [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-05-11)
 * [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-05-11)
@@ -58,7 +68,7 @@ Notes:[@helio](https://github.com/heliocastro)
 
 ### 2022.05.04
 Chair: [@Anupam](https://github.com/ag4ums)
-Notes:[@helio](https://github.com/heliocastro)
+Notes: [@helio](https://github.com/heliocastro)
 
 * [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-04-27)
 * [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-04-27)
