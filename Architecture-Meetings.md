@@ -6,6 +6,8 @@
 
 ### Prio 0
 - Attachments as external entities
+  - Generic interface
+  - Simple standard default from sw360 group
 
 ### Prio 1
 - Mapping library usage
