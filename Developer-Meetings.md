@@ -13,9 +13,23 @@
 
 [Pull Request Board](https://github.com/eclipse/sw360/projects/4) | [Issues Board](https://github.com/eclipse/sw360/projects/5)
 
-***
-
 ## Open Agenda ( to be include in next meeting or subsequent )
+
+## Meeting Minutes
+
+
+
+### 2022.06.01
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@helio](https://github.com/heliocastro)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-05-25)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-05-25)
+
+* Agenda Topics
+  * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+
+***
 
 ### 2022.05.25
 Chair: [@Anupam](https://github.com/ag4ums)
@@ -31,8 +45,6 @@ Notes: [@helio](https://github.com/heliocastro)
 dependency 
 
 ***
-
-## Meeting Minutes
 
 ### 2022.05.18
 Chair: [@Anupam](https://github.com/ag4ums)
