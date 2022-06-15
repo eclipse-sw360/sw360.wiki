@@ -39,7 +39,7 @@ Notes: [@helio](https://github.com/heliocastro)
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
 
 * Discussed topics
-  * [@Le Tien](https://github.com/tienlee) presented [Project and Release dependency network management](https://github.com/eclipse/sw360/pull/1553)
+  * [@Le Tien](https://github.com/tienlee) presented [Project and Release dependency network management](https://github.com/eclipse/sw360/pull/1553) - Decision when the PR series start to be merged, before next release or after
 
 ***
 
