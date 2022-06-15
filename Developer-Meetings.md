@@ -40,6 +40,9 @@ Notes: [@helio](https://github.com/heliocastro)
 
 * Discussed topics
   * [@Le Tien](https://github.com/tienlee) presented [Project and Release dependency network management](https://github.com/eclipse/sw360/pull/1553) - Decision when the PR series start to be merged, before next release or after
+  * [@koukihama](https://github.com/KoukiHama) - Started populate the [roadmap project](https://github.com/orgs/eclipse/projects/20/views/1)
+
+**SET BRANCH CHANGE DATE: 06.07.22**
 
 ***
 
