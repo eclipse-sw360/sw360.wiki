@@ -15,16 +15,31 @@
 
 ## Meeting Minutes
 
-### Open Agenda ( to be include in next meeting or subsequent )
+### Open Agenda ( This is the next meeting )
+### 2022.06.29
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@helio](https://github.com/heliocastro)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-06-22)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-06-22)
+
+* Agenda Topics
+  * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+
+***
+
 ### 2022.06.22
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes: [@helio](https://github.com/heliocastro)
 
-* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-06-08)
-* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-06-08)
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-06-15)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-06-15)
 
 * Agenda Topics
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+    * [Change files for tagging](https://github.com/eclipse/sw360/pull/1568)
+  * **CHORES** - Agreed on archiving
+  * **NEW WEBSITE** - Agreed to go ahead with Pull Request
 
 ***
 
