@@ -42,6 +42,7 @@ Notes: [@helio](https://github.com/heliocastro)
     * [Display AssessmentSummary Info from CLI](https://github.com/eclipse/sw360/pull/1578)
     * [User can set Group name freely](https://github.com/eclipse/sw360/pull/1581)
     * [select your group in Project page by grid](https://github.com/eclipse/sw360/pull/1575)
+    * [Update docker and thrift](https://github.com/eclipse/sw360/pull/1570)
 
 ***
 
