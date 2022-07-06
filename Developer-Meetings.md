@@ -16,6 +16,36 @@
 ## Meeting Minutes
 
 ### Open Agenda ( This is the next meeting )
+
+### 2022.07.13
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@helio](https://github.com/heliocastro)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-06-22)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-06-22)
+
+* Agenda Topics
+  * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+
+***
+
+### 2022.07.06
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@helio](https://github.com/heliocastro)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-06-22)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-06-22)
+
+* Agenda Topics
+  * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+    * [Do not copy sv](https://github.com/eclipse/sw360/pull/1580)
+    * [Display AssessmentSummary Info from CLI](https://github.com/eclipse/sw360/pull/1578)
+    * [User can set Group name freely](https://github.com/eclipse/sw360/pull/1581)
+    * [select your group in Project page by grid](https://github.com/eclipse/sw360/pull/1575)
+
+***
+
+
 ### 2022.06.29
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes: [@helio](https://github.com/heliocastro)
