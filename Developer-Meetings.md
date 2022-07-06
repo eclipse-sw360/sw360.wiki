@@ -9,9 +9,9 @@
 
 - First regular 10 minutes will be reserved for discuss specific open bugs/features requests as upon mention ahead on the regular agenda
 
-***
-
 [Pull Request Board](https://github.com/eclipse/sw360/projects/4) | [Issues Board](https://github.com/eclipse/sw360/projects/5)
+
+***
 
 ## Meeting Minutes
 
@@ -43,6 +43,9 @@ Notes: [@helio](https://github.com/heliocastro)
     * [User can set Group name freely](https://github.com/eclipse/sw360/pull/1581)
     * [select your group in Project page by grid](https://github.com/eclipse/sw360/pull/1575)
     * [Update docker and thrift](https://github.com/eclipse/sw360/pull/1570)
+  
+  * Possible SPDX opportunity due TOSHIBA upcoming pull request. Should be discussed as topic for architectural meeting
+  * New Website is live. Working on documentation started
 
 ***
 
