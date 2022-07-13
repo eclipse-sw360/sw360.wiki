@@ -18,14 +18,24 @@
 ### Open Agenda ( This is the next meeting )
 
 ### 2022.07.13
-Chair: [@Anupam](https://github.com/ag4ums)
-Notes: [@helio](https://github.com/heliocastro)
+Chair: [@Kouki](https://github.com/koukihama)
+Notes: [@Kouki](https://github.com/koukihama)
 
 * [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-06-22)
 * [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-06-22)
 
 * Agenda Topics
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+  * [feat(ui):filter active users](https://github.com/eclipse/sw360/pull/1590)
+    *  No reviewer, but Hama will check it quickly before reviewer are assigned officially.
+  * [SPDX function](https://github.com/eclipse/sw360/pull/1503)
+    * Toshiba plan to split 3 PR, "New SPDX library", "Edit/show SPDX info", "Import SPDX files"
+    * Need to discuss about "Import SPDX files" more
+  * Update presentation pages in sw360 web site
+    * https://www.eclipse.org/sw360/presentations/
+  * Kouki Hama is making roadmap project with [this file](https://github.com/eclipse/sw360/files/8823661/20220531-Roadmap.SW60-public.xlsx) 
+  * Anupam will back next meeting.
+
 
 ***
 
