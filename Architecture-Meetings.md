@@ -1,5 +1,10 @@
 # Architecture Meetings
 
+## ARCH 102 - 2022.07.20 - User Handling
+
+**Topics:**
+- User handling. Rest API, OAuth login
+
 ## ARCH 101 - 2022.05.25 - Bootstrap
 
 **Topics:**
