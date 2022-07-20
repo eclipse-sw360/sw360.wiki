@@ -1,5 +1,11 @@
 # Architecture Meetings
 
+* **When**: Irregular Wednesdays, 30 minutes prior Developer meeting
+* **Where**: [sw360 Jitsi](https://meet.jit.si/sw360-community)
+  * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
+
+***
+
 ## ARCH 102 - 2022.07.20 - User Handling
 
 **Topics:**
