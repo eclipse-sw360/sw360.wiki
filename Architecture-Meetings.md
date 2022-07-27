@@ -4,6 +4,10 @@
 
 ***
 
+## ARCH 103 - 2022.07.20 - Rolling development and Gradle
+- Increase lenience of minor commits to fix obvious issues
+- Discuss state of gradle build and how we can tackle/help
+
 ## ARCH 102 - 2022.07.20 - User Handling
 
 **Topics:**
