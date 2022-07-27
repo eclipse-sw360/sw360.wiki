@@ -29,7 +29,8 @@ Notes: [@helio](https://github.com/heliocastro)
 * Agenda Topics
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
   * Warnings and sanitize code: Current codebase is issuing several simple warnings and should be considered a taskforce to clean up this to make easy modernization of sw360.
-  * Liferay migration and do a merge + stabilization stage instead of wait to solve 
+  * Liferay migration and do a merge + stabilization stage instead of wait to solve
+  * Slack and new rules
 
 ***
 
