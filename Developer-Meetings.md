@@ -32,6 +32,7 @@ Notes: [@helio](https://github.com/heliocastro)
   * Liferay migration and do a merge + stabilization stage instead of wait to solve
   * Slack and new rules
   * New contributors - How speed up adoption - Who is in charge (anynone ?)
+  * @katharina - Documentation - We have a possible technical writer
 
 ***
 
