@@ -19,12 +19,26 @@
 
 ***
 
+### 2022.07.27
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@helio](https://github.com/heliocastro)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-07-20)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-07-20)
+
+* Agenda Topics
+  * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
+  * Warnings and sanitize code: Current codebase is issuing several simple warnings and should be considered a taskforce to clean up this to make easy modernization of sw360.
+  * Liferay migration and do a merge + stabilization stage instead of wait to solve 
+
+***
+
 ### 2022.07.20
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes: [@helio](https://github.com/heliocastro)
 
-* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-06-13)
-* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-06-13)
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-07-13)
+* [Merged pull requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-07-13)
 
 * Agenda Topics
   * 10 minutes - [Pull Request discussion](https://github.com/eclipse/sw360/projects/4)
