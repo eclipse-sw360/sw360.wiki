@@ -31,8 +31,8 @@ Notes: [@helio](https://github.com/heliocastro)
   * Warnings and sanitize code: Current codebase is issuing several simple warnings and should be considered a taskforce to clean up this to make easy modernization of sw360.
   * Liferay migration and do a merge + stabilization stage instead of wait to solve
   * Slack and new rules
-  * New contributors - How speed up adoption - Who is in charge (anynone ?)
   * @katharina - Documentation - We have a possible technical writer
+  * New contributors - How speed up adoption - Who is in charge (anynone ?)
 
 ***
 
