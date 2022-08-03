@@ -24,7 +24,7 @@ Notes: [@arunazhakesan](https://github.com/arunazhakesan)
 
 * No New Issues since 2022.07.27
 * No new Merged pull requests since 2022.07.27
-* Agenda Topics
+* Discussed Topics
   * Proposal from Arun regarding a public instance of SW360 (without Project module) to share clearing information to larger audience. This should be discussed further 
 
 
