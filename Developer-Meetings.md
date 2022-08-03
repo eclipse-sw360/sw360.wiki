@@ -18,6 +18,15 @@
 ### Open Agenda ( This is the next meeting )
 
 ***
+### 2022.08.03
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@arunazhakesan](https://github.com/arunazhakesan)
+
+* No New Issues since 2022.07.27
+* No new Merged pull requests since 2022.07.27
+* Agenda Topics
+  * Proposal from Arun regarding a public instance of SW360 (without Project module) to share clearing information to larger audience. This should be discussed further 
+
 
 ### 2022.07.27
 Chair: [@Anupam](https://github.com/ag4ums)
