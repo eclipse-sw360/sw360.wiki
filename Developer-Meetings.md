@@ -18,14 +18,24 @@
 ### Open Agenda ( This is the next meeting )
 
 ***
+
+### 2022.08.10
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@arunazhakesan](https://github.com/arunazhakesan)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-07-27+) 
+* [Merged Pull Requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-07-27+)
+* **Discussed Topics**
+  * Proposal from Arun regarding implementing GDPR compliance for SW360 tool. Further discussion to be done on the core aspects of user management that gets affected when this feature is implemented,. 
+***
 ### 2022.08.03
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes: [@arunazhakesan](https://github.com/arunazhakesan)
 
 * No New Issues since 2022.07.27
 * No new Merged pull requests since 2022.07.27
-* Discussed Topics
-  * Proposal from Arun regarding a public instance of SW360 (without Project module) to share clearing information to larger audience. This should be discussed further 
+* ** Discussed Topics**
+  * Proposal from Arun regarding a public instance of SW360 (without Project module) to share clearing information to larger audience. Further discussion to be done on the final plan.
 
 
 ### 2022.07.27
