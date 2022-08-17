@@ -18,6 +18,17 @@
 ### Open Agenda ( This is the next meeting )
 
 ***
+### 2022.08.17
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@arunazhakesan](https://github.com/arunazhakesan)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-08-03+)
+* [Merged Pull Requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-08-03+)
+* **Discussed Topics**
+   * SW360 Client update required for ORT
+   * Nomination process for new committers 
+   * Initial discussion on [issue 1611](https://github.com/eclipse/sw360/issues/1611) 
+
 
 ### 2022.08.10
 Chair: [@Anupam](https://github.com/ag4ums)
