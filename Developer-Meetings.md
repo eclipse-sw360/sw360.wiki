@@ -17,7 +17,23 @@
 
 ### Open Agenda ( This is the next meeting )
 
+
 ***
+
+### 2022.08.24
+
+Chair: [@Kouki](https://github.com/koukihama)
+Notes: [@Kouki](https://github.com/koukihama)
+
+* [New Issues](https://github.com/eclipse/sw360/issues?q=is%3Aissue+is%3Aopen+created%3A%3E2022-08-03+)
+* [Merged Pull Requests](https://github.com/eclipse/sw360/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E2022-08-03+)
+* **Discussed Topics**
+   * https://github.com/eclipse/sw360/issues/1616
+   * ECC tab dont have dependesies info
+   * Disscution about version up will be hold on next arcitecture meeting
+
+
+
 ### 2022.08.17
 Chair: [@Anupam](https://github.com/ag4ums)
 Notes: [@arunazhakesan](https://github.com/arunazhakesan)
