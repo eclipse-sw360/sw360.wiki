@@ -18,6 +18,7 @@
 ### Open Agenda ( This is the next meeting )
 * Development: Should we adopt pre-commit hooks ?
   * https://github.com/dustinsand/pre-commit-jvm
+  * https://github.com/Cosium/git-code-format-maven-plugin
 
 ***
 ### 2022.10.12
