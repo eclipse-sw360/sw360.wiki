@@ -16,7 +16,8 @@
 ## Meeting Minutes
 
 ### Open Agenda ( This is the next meeting )
-
+* Development: Should we adopt pre-commit hooks ?
+  * https://github.com/dustinsand/pre-commit-jvm
 
 ***
 ### 2022.10.12
