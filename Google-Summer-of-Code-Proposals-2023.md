@@ -43,8 +43,8 @@ Currently, discussion happening on https://github.com/eclipse/sw360/discussions/
 2. [Rest API and UI Improvement for sw360 project](#Rest-API-and-UI-Improvement-for-sw360-project)
 3. [Improving automation with fossology](#Improving-automation-with-fossology)
 4. [Import and Export release information between multiple sw360 servers](#Import-and-Export-release-information-between-multiple-sw360-servers)
-5. [Creating Project as a service in Sw360](Creating-Project-as-a-service-in-Sw360)
-6. [ORT Integration](ORT-Integration)
+5. [Creating Project as a service in Sw360](#Creating-Project-as-a-service-in-Sw360)
+6. [ORT Integration](#ORT-Integration)
 
 ### Support CycloneDX report
 #### Goal: Creating CycloneDX reports along with SPDX and other formats
