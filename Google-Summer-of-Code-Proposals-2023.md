@@ -121,7 +121,7 @@ Links:
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 
-### Title: ORT Integration
+### ORT Integration
 #### Goal: Extending the existing ORT integration with sw360 (https://github.com/eclipse/sw360/issues/1179 ).  
 
 | Category | Rating |
