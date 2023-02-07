@@ -64,6 +64,7 @@ Links:
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 
+
 ### Rest API and UI Improvement for sw360 project
 #### Goal: Creating and extending existing endpoints to support sw360 New UI based on react. 
 SW360 uses Liferay as a frontend, we are currently looking for a new UI for sw360 based on react 
@@ -82,6 +83,7 @@ Links:
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 
+
 ### Improving automation with fossology
 #### Goal: Extending the existing sw360-fossology automation, so that we can automate the component scanning and uploading fossology generated report seamlessly.  
 
@@ -94,6 +96,7 @@ Links:
 | Project Infrastructure | ** |
 | Project size | Large |
 | Preferred contributor | Student/Professional |
+
 
 ### Import and Export release information between multiple sw360 servers
 #### Goal: Creating an importer and exporter service in sw360 to export the release information from one server in json that can be imported to another server
@@ -108,6 +111,7 @@ Links:
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 
+
 ### Creating Project as a service in Sw360
 #### Goal: Idea is to create a project as a service that can then be used by multiple BU/Org to reuse common component repository 
 
@@ -121,6 +125,7 @@ Links:
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 
+
 ### ORT Integration
 #### Goal: Extending the existing ORT integration with sw360 (https://github.com/eclipse/sw360/issues/1179 ).  
 
@@ -133,6 +138,7 @@ Links:
 | Project Infrastructure | ** |
 | Project size | Large |
 | Preferred contributor | Student/Professional |
+
 
 # GSOC 2023 Meetings Table
 
