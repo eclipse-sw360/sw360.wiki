@@ -23,6 +23,14 @@ If you are interested in an application - great! We encourage your application. 
 
 Interested in becoming a mentor? Please reach out to us!
 
+Proposed so far 
+- [Abdul Kapti](https://github.com/akapti) 
+- [Anupam Ghosh](https://github.com/ag4ums)
+- [Gaurav Mishra](https://github.com/GMishx)
+- [Rudra Chopra](https://github.com/rudra-superrr)
+- [Smruti Prakash Sahoo](https://github.com/smrutis1)
+- [Eldrin](https://github.com/eldrin30)
+
 ## Topic Proposals
 
 Please reach out to us to add more proposals for GSoC 2023.
