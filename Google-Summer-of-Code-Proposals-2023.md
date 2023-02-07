@@ -34,6 +34,8 @@ Currently, discussion happening on https://github.com/eclipse/sw360/discussions/
 1. [Support CycloneDX report](#support-CycloneDX-report)
 2. [Rest API and UI Improvement for sw360 project](#Rest-API-and-UI-Improvement-for-sw360-project)
 3. [Improving automation with fossology](#Improving-automation-with-fossology)
+4. [Import and Export release information between multiple sw360 servers](#Import-and-Export-release-information-between-multiple-sw360-servers)
+5. [Creating Project as a service in Sw360](Creating-Project-as-a-service-in-Sw360)
 
 ### Support CycloneDX report
 #### Goal: Creating CycloneDX reports along with SPDX and other formats
@@ -71,7 +73,7 @@ Links:
 | Preferred contributor | Student/Professional |
 
 ### Improving automation with fossology
-#### Goal: Extending the existing sw360-fossology automation so that we can automate the scanning and uploading fossology generated report seamlessly.  
+#### Goal: Extending the existing sw360-fossology automation, so that we can automate the component scanning and uploading fossology generated report seamlessly.  
 
 | Category | Rating |
 | :-- | :-- |
@@ -83,6 +85,31 @@ Links:
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 
+### Import and Export release information between multiple sw360 servers
+#### Goal: Creating an importer and exporter service in sw360 to export the release information from one server in json that can be imported to another server
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | * |
+| Fun/Periphial | *** |
+| Core Development | *** |
+| Project Infrastructure | ** |
+| Project size | Large |
+| Preferred contributor | Student/Professional |
+
+### Creating Project as a service in Sw360
+#### Goal: Idea is to create a project as a service that can then be used by multiple BU/Org to reuse common component repository 
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | * |
+| Fun/Periphial | *** |
+| Core Development | *** |
+| Project Infrastructure | ** |
+| Project size | Large |
+| Preferred contributor | Student/Professional |
 
 # GSOC 2023 Meetings Table
 
