@@ -66,6 +66,7 @@ Links:
 ### Rest API and UI Improvement for sw360 project
 #### Goal: Creating and extending existing endpoints to support sw360 New UI based on react. 
 SW360 uses Liferay as a frontend, we are currently looking for a new UI for sw360 based on react 
+Multiple different Topics like Projects, Component, License and ECC, Admin and Preference, Request and Clearing request, Searching)
 
 Links:
 - https://github.com/eclipse/sw360/issues/1826
