@@ -32,6 +32,7 @@ Currently, discussion happening on https://github.com/eclipse/sw360/discussions/
 ## Topic Proposals from 2023
 
 1. [Support CycloneDX report](#support-CycloneDX-report)
+2. [Rest API and UI Improvement for sw360 project](#Rest-API-and-UI-Improvement-for-sw360-project)
 
 
 ### Support CycloneDX report
@@ -49,6 +50,23 @@ Links:
 | Risk/Exploratory | * |
 | Fun/Periphial | ** |
 | Core Development | * |
+| Project Infrastructure | ** |
+| Project size | Large |
+| Preferred contributor | Student/Professional |
+
+### Rest API and UI Improvement for sw360 project
+#### Goal: Creating and extending existing endpoints to support sw360 New UI based on react. 
+SW360 uses Liferay as a frontend, we are currently looking for a new UI for sw360 based on react 
+
+Links:
+- https://github.com/eclipse/sw360/issues/1826
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | * |
+| Fun/Periphial | *** |
+| Core Development | *** |
 | Project Infrastructure | ** |
 | Project size | Large |
 | Preferred contributor | Student/Professional |
