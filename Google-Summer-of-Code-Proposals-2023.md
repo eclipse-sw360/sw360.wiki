@@ -33,11 +33,10 @@ Currently, discussion happening on https://github.com/eclipse/sw360/discussions/
 
 1. [Support CycloneDX report](#support-CycloneDX-report)
 2. [Rest API and UI Improvement for sw360 project](#Rest-API-and-UI-Improvement-for-sw360-project)
-
+3. [Improving automation with fossology](#Improving-automation-with-fossology)
 
 ### Support CycloneDX report
-
-### Goal: Creating CycloneDX reports along with SPDX and other formats
+#### Goal: Creating CycloneDX reports along with SPDX and other formats
 CycloneDX is another popular format for generating SBOMs. Having SW360 import reports in CycloneDX along with SPDX will enable integration with more tools.
 
 Links:
@@ -70,6 +69,20 @@ Links:
 | Project Infrastructure | ** |
 | Project size | Large |
 | Preferred contributor | Student/Professional |
+
+### Improving automation with fossology
+#### Goal: Extending the existing sw360-fossology automation so that we can automate the scanning and uploading fossology generated report seamlessly.  
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | * |
+| Fun/Periphial | *** |
+| Core Development | *** |
+| Project Infrastructure | ** |
+| Project size | Large |
+| Preferred contributor | Student/Professional |
+
 
 # GSOC 2023 Meetings Table
 
