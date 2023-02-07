@@ -20,4 +20,5 @@
 
 [Architecture Meeting](Architecture-Meetings) - Here we design the futre of SW360
 
+[GSoC Proposal - 2023](https://github.com/eclipse/sw360/wiki/Google-Summer-of-Code-Proposals-2023)
 
