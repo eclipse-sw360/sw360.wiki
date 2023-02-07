@@ -120,6 +120,19 @@ Links:
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 
+### Title: ORT Integration
+#### Goal: Extending the existing ORT integration with sw360 (https://github.com/eclipse/sw360/issues/1179 ).  
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | * |
+| Fun/Periphial | *** |
+| Core Development | *** |
+| Project Infrastructure | ** |
+| Project size | Large |
+| Preferred contributor | Student/Professional |
+
 # GSOC 2023 Meetings Table
 
 To coordinate work, we have had regular meetings for the different topics open for the community.
