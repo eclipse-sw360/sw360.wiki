@@ -1,8 +1,8 @@
 * **When**: Every Wednesday
 * **Time**: 
   * 10:00 CEST ( Central European Time )
-  * 14:30 IST ( India Standard Time )
-  * 18:00 JST ( Japan Standard Time )
+  * 13:30 IST ( India Standard Time )
+  * 17:00 JST ( Japan Standard Time )
   * 01:00 AM PST ( Pacific Standard Time )
 * **Where**: [sw360 Jitsi](https://meet.jit.si/sw360-community)
   * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
