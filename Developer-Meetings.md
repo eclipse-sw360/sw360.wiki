@@ -16,12 +16,14 @@
 ## Meeting Minutes
 
 ### Open Agenda ( This is the next meeting )
+* Status of package PR
 * sw360: Lucene must go ...
   * [Couchdb own find](https://docs.couchdb.org/en/stable/api/database/find.html)
 * sw360-frontend: App routing ftw.
   * [NextJS app router](https://nextjs.org/docs/app)
 * sw360-frontend: Coding guidelines.
   * [Coding Style](https://github.com/eclipse-sw360/sw360-frontend/discussions/33)
+
 
 
 ***
