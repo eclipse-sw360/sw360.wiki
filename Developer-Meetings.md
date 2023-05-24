@@ -16,8 +16,13 @@
 ## Meeting Minutes
 
 ### Open Agenda ( This is the next meeting )
+* sw360-frontend: Coding guidelines.
+  * [Coding Style](https://github.com/eclipse-sw360/sw360-frontend/discussions/33)
+* sw360 oauth2 authorization client
+  -  Where should we go
 
-
+***
+### 2022.10.12
 * Status of package PR
   - Demo was given by Abdul
   - Is in internal review to optimization
@@ -25,10 +30,10 @@
   - Maybe we add information of which package manager 
 * sw360: Lucene must go ...
   * [Couchdb own find](https://docs.couchdb.org/en/stable/api/database/find.html)
+    - Verify indexes usage and necessity of reindex before user return
 * sw360-frontend: App routing ftw.
   * [NextJS app router](https://nextjs.org/docs/app)
-* sw360-frontend: Coding guidelines.
-  * [Coding Style](https://github.com/eclipse-sw360/sw360-frontend/discussions/33)
+
 
 
 
