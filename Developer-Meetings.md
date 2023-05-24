@@ -16,7 +16,13 @@
 ## Meeting Minutes
 
 ### Open Agenda ( This is the next meeting )
+
+
 * Status of package PR
+  - Demo was given by Abdul
+  - Is in internal review to optimization
+  - Enable import from CycloneDX
+  - Maybe we add information of which package manager 
 * sw360: Lucene must go ...
   * [Couchdb own find](https://docs.couchdb.org/en/stable/api/database/find.html)
 * sw360-frontend: App routing ftw.
