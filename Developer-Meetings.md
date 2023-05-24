@@ -16,10 +16,13 @@
 ## Meeting Minutes
 
 ### Open Agenda ( This is the next meeting )
-* Development: Should we adopt pre-commit hooks ?
-  * https://github.com/dustinsand/pre-commit-jvm
-  * https://github.com/diffplug/spotless/tree/main/plugin-maven#google-java-format
-  * https://github.com/Cosium/git-code-format-maven-plugin
+* sw360: Lucene must go ...
+  * [Couchdb own find](https://docs.couchdb.org/en/stable/api/database/find.html)
+* sw360-frontend: App routing ftw.
+  * [NextJS app router](https://nextjs.org/docs/app)
+* sw360-frontend: Coding guidelines.
+  * [Coding Style](https://github.com/eclipse-sw360/sw360-frontend/discussions/33)
+
 
 ***
 ### 2022.10.12
