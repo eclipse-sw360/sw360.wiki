@@ -18,7 +18,7 @@
 
 
 ***
-### Open Agenda ( This is the next meeting )
+### Open Agenda ( To be discussed in the next meeting )
 * sw360-frontend: Coding guidelines.
   * [Coding Style](https://github.com/eclipse-sw360/sw360-frontend/discussions/33)
 * sw360 oauth2 authorization client
