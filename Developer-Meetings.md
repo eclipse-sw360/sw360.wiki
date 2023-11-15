@@ -15,6 +15,9 @@
 
 ## Meeting Minutes
 
+
+
+***
 ### Open Agenda ( This is the next meeting )
 * sw360-frontend: Coding guidelines.
   * [Coding Style](https://github.com/eclipse-sw360/sw360-frontend/discussions/33)
@@ -22,6 +25,20 @@
   -  Where should we go
 
 ***
+### 2023.11.15
+
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@arunazhakesan](https://github.com/arunazhakesan)
+
+1. Open PR's are reviewed
+1. Dashboard feature is discussed. @heliocastro raises few concerns regarding the current logic of having an external script
+
+Discussions
+
+1. How can attachments be managed across different SW360 instances? Alternatives for current approach.
+1. @heliocastro mentions the need to break the main branch for bringing in new changes. For update from V.18 to V.19. Will have a follow up meeting to decide the specifics of release management. @anupam mentions the lack of resources to support a maintenance branch. 
+1. Test cases for SW360 should be implemented. @heliocastro suggests that to do automated test cases for UI only after change from Liferay. Also  suggests to try it via docker container. @anupam suggests to have a  validation test to be done outside sw360. The need to document the What & How of test use case. 
+
 ### 2022.10.12
 * Status of package PR
   - Demo was given by Abdul
