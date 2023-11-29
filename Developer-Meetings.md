@@ -25,6 +25,15 @@
   -  Where should we go
 
 ***
+### 2023.11.29
+
+Chair: [@Anupam](https://github.com/ag4ums)
+Notes: [@arunazhakesan](https://github.com/arunazhakesan)
+
+* 24 Open PRs - discussion on updates 
+* Afsah updates on PR#2221 &2220
+* Shruthi demos & discusses Keyclock 
+
 ### 2023.11.15
 
 Chair: [@Anupam](https://github.com/ag4ums)
