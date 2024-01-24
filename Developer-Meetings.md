@@ -35,6 +35,8 @@
   * Java 17 (minimum)
   * Keycloak authentication
 * No major changes in backend until v 19. 
+* Cariad, in future will contribute the security  fixes upstream. Helio is working on it.
+* Need to check the open security issues for SW360. Should discuss this in next meeting 2024.01.31 @ag4ums
 ***
 ### 2023.11.29
 
