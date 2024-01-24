@@ -25,6 +25,17 @@
   -  Where should we go
 
 ***
+### 2024.01.24
+
+* Release management - needs to be discussed, agreed and documented.
+* Versioning of REST API
+* Expecting a lot of breaking changes in version 19 with NextJS. 
+  * No Liferay and 
+  * No Postgres
+  * Java 17 (minimum)
+  * Keycloak authentication
+* No major changes in backend until v 19. 
+***
 ### 2023.11.29
 
 Chair: [@Anupam](https://github.com/ag4ums)
