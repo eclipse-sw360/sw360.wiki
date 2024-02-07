@@ -25,6 +25,14 @@
   -  Where should we go
 
 ***
+### 2024.02.07
+
+* Arun proposes to have volunteers for taking notes for Wednesday community calls.
+* Discussed issue #2298 from ADV
+* closed few PRs & Issues from the list
+* Helio suggests not to merge any new UI enhancements until new version
+* @smruthi presents possibile reference to new repo structure (related to discussion #2295)
+***
 ### 2024.01.24
 
 * Release management - needs to be discussed, agreed and documented.
