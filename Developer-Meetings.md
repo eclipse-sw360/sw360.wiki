@@ -23,6 +23,12 @@
   * [Coding Style](https://github.com/eclipse-sw360/sw360-frontend/discussions/33)
 * sw360 oauth2 authorization client
   -  Where should we go
+***
+### 2024.02.28
+
+* Anupam discusses #23330
+* Discussion on open PRs.
+
 
 ***
 ### 2024.02.07
