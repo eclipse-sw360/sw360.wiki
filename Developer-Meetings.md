@@ -24,6 +24,16 @@
 * sw360 oauth2 authorization client
   -  Where should we go
 ***
+### 2024.03.13
+
+* Anupam raises question about couch DB compaction, and deploy SW360 from scratch outside docker.
+* Helio gave updates from ORT community days and the possibility of having SW360 to be extended to support more use cases.
+* Arun proposes to have offline meeting of project leads to plan the follow up steps. 
+* Team agrees to consider an additional community day during the next OSS conference in Europe. (Sept in Austria)
+* Gaurav demonstrates Couch DB related changes and updates required for Sw360.
+
+
+***
 ### 2024.02.28
 
 * Anupam discusses #23330
