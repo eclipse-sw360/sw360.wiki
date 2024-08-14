@@ -1,6 +1,6 @@
 * **When**: Every Wednesday
 * **Time**: 
-  * 10:00 CEST ( Central European Time )
+  * 11:00 CET/CEST ( Central European Time )
   * 14:30 IST ( India Standard Time )
   * 18:00 JST ( Japan Standard Time )
   * 02:00 AM PST ( Pacific Standard Time )
@@ -19,10 +19,14 @@
 
 ***
 ### Open Agenda ( To be discussed in the next meeting )
-* sw360-frontend: Coding guidelines.
-  * [Coding Style](https://github.com/eclipse-sw360/sw360-frontend/discussions/33)
-* sw360 oauth2 authorization client
-  -  Where should we go
+* Empty
+
+***
+### 2024.08.14
+
+* Nouveau ? Straight to Postgres ? The cost of migrate to new CouchDb Nouveau and maintenance and testing is no small. The changes affect even current databases. Should we consider move to Postgres ?
+* ORM ? Do Cloudant still makes sense ?
+
 ***
 ### 2024.03.13
 
