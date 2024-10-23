@@ -20,6 +20,13 @@
 ***
 ### Open Agenda ( To be discussed in the next meeting )
 * Empty
+***
+### 2024.10.23
+
+* New release candidate for backend with tag 19.0.0. RC pull request to be created October 23 Action - @gaurav
+  * Will follow the sematic versioning for fixes and features. Eg: 19.0.X for fixes and 19.X.0 for features 
+* New Release candidate for front end with tag 0.1.0. Target date is Nov 13th. Action - @helio 
+* 
 
 ***
 ### 2024.08.14
