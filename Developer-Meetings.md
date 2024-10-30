@@ -21,9 +21,16 @@
 ### Open Agenda ( To be discussed in the next meeting )
 * Empty
 ***
+### 2024.10.30
+
+* New release [19.0.0-M1](https://github.com/eclipse-sw360/sw360/releases/tag/sw360-19.0.0-M1) tagged for the backend.
+* [#2659](https://github.com/eclipse-sw360/sw360/pull/2659) created as first commit with snapshot after release tag.
+* Front-end still lint errors in 2-3 sections and should be resolved soon.
+
+***
 ### 2024.10.23
 
-* New release candidate for backend with tag 19.0.0. RC pull request to be created October 23 Action - @gaurav
+* New release candidate for backend with tag 19.0.0. RC pull request to be created October 23 Action - @GMishx
   * Will follow the sematic versioning for fixes and features. Eg: 19.0.X for fixes and 19.X.0 for features 
 * New Release candidate for front end with tag 0.1.0. Target date is Nov 13th. Action - @helio 
 * 
