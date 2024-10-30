@@ -4,7 +4,7 @@
   * 14:30 IST ( India Standard Time )
   * 18:00 JST ( Japan Standard Time )
   * 02:00 AM PST ( Pacific Standard Time )
-* **Where**: [sw360 Developer Weekly Meeting (Jitsi) ](https://meet.jit.si/moderated/2052940e783944a6fe133d16e7dfd651d73d8a5e200c731687d6bb44e351debb)
+* **Where**: [sw360 Developer Weekly Meeting (Jitsi) ](https://meet.jit.si/Sw360-DeveloperMeeting-Weekly)
   * Backup meeting: [sw360 Zoom](https://us04web.zoom.us/j/9381796161)
 
 - First regular 10 minutes will be reserved for discuss specific open bugs/features requests as upon mention ahead on the regular agenda
