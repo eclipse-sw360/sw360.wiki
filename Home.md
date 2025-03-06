@@ -18,7 +18,7 @@
 
 [Developers Meeting](Developer-Meetings) - Weekly development day to day discussion, including operational, pull request discussions and so on
 
-[Architecture Meeting](Architecture-Meetings) - Here we design the futre of SW360
+[Architecture Meeting](Architecture-Meetings) - Here we design the future of SW360
 
 [GSoC Proposal - 2023](https://github.com/eclipse/sw360/wiki/Google-Summer-of-Code-Proposals-2023)
 
