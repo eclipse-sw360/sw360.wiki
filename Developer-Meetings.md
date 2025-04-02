@@ -1,5 +1,6 @@
 * **When**: Every Wednesday
 * **Time**: 
+  * 09:00 UTC ( Coordinated Universal Time )
   * 11:00 CET/CEST ( Central European Time )
   * 14:30 IST ( India Standard Time )
   * 18:00 JST ( Japan Standard Time )
